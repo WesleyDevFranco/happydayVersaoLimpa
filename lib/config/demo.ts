@@ -31,6 +31,20 @@ export const DEMO_CONFIG: SiteConfig = {
     photo: `${P}/about-us.jpeg`,
   },
 
+  letter: {
+    ...DEFAULT_CONFIG.letter,
+    body: `{recipient},
+
+Lembra daquele café que era pra durar meia hora? Virou almoço, o almoço virou jantar, e eu voltei pra casa sabendo que tinha alguma coisa diferente em você.
+
+De lá pra cá foram cafés demais, filmes ruins que a gente jurou que iam ser bons, uma semana em Boipeba com o celular sem sinal e o pé na areia, e um monte de domingo à toa que eu não trocaria por nada.
+
+Toda vez que toca Velha Infância eu volto pro carro, nós dois cantando errado e rindo do próprio desafino. "Eu gosto de você, e gosto de ficar com você" — nunca uma letra falou tanto por mim.
+
+Esse site é pequeno perto de tudo que você me dá só por estar do meu lado. Mas ele foi feito com o mesmo cuidado com que eu te amo.
+
+Feliz 1 ano. Daqui a 10 anos a gente volta aqui e vê que já valia a pena desde o primeiro café.`,
+  },
 
   galleries: [
     {
@@ -61,11 +75,24 @@ export const DEMO_CONFIG: SiteConfig = {
 
     slides: {
       ...DEFAULT_CONFIG.retro.slides,
+      whereStarted: {
+        ...DEFAULT_CONFIG.retro.slides.whereStarted,
+        context: "um café que era pra durar meia hora e durou o dia inteiro",
+      },
+      trips: {
+        ...DEFAULT_CONFIG.retro.slides.trips,
+        label: "LITORAL BAIANO",
+        destinations: [
+          { name: "Boipeba, BA", color: "#FF7A5A" },
+          { name: "Caraíva, BA", color: "#FFE07A" },
+        ],
+      },
       song: {
         ...DEFAULT_CONFIG.retro.slides.song,
         title: "Velha Infância",
         artist: "Tribalistas",
         coverSrc: "/covers/demo/velha-infancia.jpg",
+        verse: "eu gosto de você, e gosto de ficar com você",
       },
       photos: {
         ...DEFAULT_CONFIG.retro.slides.photos,
@@ -87,6 +114,7 @@ export const DEMO_CONFIG: SiteConfig = {
       favPhoto: {
         ...DEFAULT_CONFIG.retro.slides.favPhoto,
         src: `${P}/fav-photo.jpeg`,
+        caption: "a foto que eu abro toda vez que bate saudade",
       },
     },
   },
