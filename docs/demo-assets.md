@@ -22,48 +22,55 @@ volte para as sintetizadas (`npm run audio`).
 
 ## Fotos
 
-39 fotos CC0 (domínio público, sem exigência de atribuição), quase todas
-importações do Unsplash da época em que ele era CC0, baixadas do Wikimedia
-Commons. A tabela existe pra rastrear cada arquivo.
+39 fotos em domínio público (CC0 ou Public Domain Mark), escolhidas pelo
+estilo "Pinterest": luz natural, tons de filme, momentos espontâneos. Vêm de
+duas fontes:
+
+- 22 do Wikimedia Commons, quase todas importações do Unsplash e do
+  Pexels da época em que eles eram CC0;
+- 17 da coleção de domínio público do rawpixel, achadas pela API
+  do Openverse.
+
+Nenhuma exige atribuição; a tabela existe pra rastrear cada arquivo.
 
 | arquivo | título | autor | licença | origem |
 | --- | --- | --- | --- | --- |
-| `about-us.jpeg` | Love Story (Unsplash).jpg | Scott Webb scottwebb | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_Story_(Unsplash).jpg) |
-| `fav-photo.jpeg` | The moment after getting engaged (Unsplash).jpg | Jordan Bauer jordanbauer | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:The_moment_after_getting_engaged_(Unsplash).jpg) |
-| `dates/thumb.jpeg` | Happy young couple cuddling (Unsplash).jpg | João Silas joaosilas | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Happy_young_couple_cuddling_(Unsplash).jpg) |
-| `dates/photo-1.jpeg` | Caffè Latte at Pilgrims, Milton, Australia (Unsplash).jpg | Chiara Pinna chiarapinna | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Caff%C3%A8_Latte_at_Pilgrims,_Milton,_Australia_(Unsplash).jpg) |
-| `dates/photo-2.jpeg` | Coffee and Friends (Unsplash).jpg | Nathan Dumlao nate_dumlao | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Coffee_and_Friends_(Unsplash).jpg) |
-| `dates/photo-3.jpeg` | Love session (Unsplash).jpg | Artsy Vibes artsyvibes | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_session_(Unsplash).jpg) |
-| `dates/photo-4.jpeg` | Leaning together in Cianorte (Unsplash).jpg | João Silas joaosilas | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Leaning_together_in_Cianorte_(Unsplash).jpg) |
-| `dates/photo-5.jpeg` | Couple stands together on grass (Unsplash).jpg | Scott Webb scottwebb | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couple_stands_together_on_grass_(Unsplash).jpg) |
-| `dates/photo-6.jpeg` | Couple at Boston marina (Unsplash).jpg | Alice Donovan Rouse alicekat | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couple_at_Boston_marina_(Unsplash).jpg) |
-| `dates/photo-7.jpeg` | Hugging in the winter (Unsplash).jpg | freestocks.org freestocks | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Hugging_in_the_winter_(Unsplash).jpg) |
-| `dates/photo-8.jpeg` | Christmas tree lot kiss (Unsplash).jpg | Ian Schneider goian | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Christmas_tree_lot_kiss_(Unsplash).jpg) |
-| `dates/photo-9.jpeg` | Latte Art Chiang Mai (Unsplash).jpg | Waranya Mooldee anyadiary | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Latte_Art_Chiang_Mai_(Unsplash).jpg) |
-| `dates/photo-10.jpeg` | World Changing Couple (part 3) (Unsplash).jpg | Robert King 116peoplepursuer | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:World_Changing_Couple_(part_3)_(Unsplash).jpg) |
-| `random/thumb.jpeg` | Kissing with engagement ring (Unsplash).jpg | Scott Webb scottwebb | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Kissing_with_engagement_ring_(Unsplash).jpg) |
-| `random/photo-1.jpeg` | Happy couple with flowers (Unsplash).jpg | Chiến Phạm quangchien6041 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Happy_couple_with_flowers_(Unsplash).jpg) |
-| `random/photo-2.jpeg` | Holding hands by wall (Unsplash).jpg | freestocks.org freestocks | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Holding_hands_by_wall_(Unsplash).jpg) |
-| `random/photo-3.jpeg` | Holding hands in a meadow (Unsplash).jpg | andrew welch andrewwelch3 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Holding_hands_in_a_meadow_(Unsplash).jpg) |
-| `random/photo-4.jpeg` | Chilling lovers. (Unsplash).jpg | Sweet Ice Cream Photography sweeticecreamphotography | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Chilling_lovers._(Unsplash).jpg) |
-| `random/photo-5.jpeg` | Love Bug (Unsplash).jpg | frank mckenna frankiefoto | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_Bug_(Unsplash).jpg) |
-| `random/photo-6.jpeg` | Love under setting sun (Unsplash).jpg | Mayur Gala mayurgala | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_under_setting_sun_(Unsplash).jpg) |
-| `random/photo-7.jpeg` | Love (Unsplash).jpg | EVREN AYDIN evrenaydin | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_(Unsplash).jpg) |
-| `random/photo-8.jpeg` | Person holding to-go coffee (Unsplash).jpg | Karen Cantú Q karencantuq | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Person_holding_to-go_coffee_(Unsplash).jpg) |
-| `random/photo-9.jpeg` | Lost within Love (Unsplash).jpg | Kirushanthan Krishnapillai cricket_97 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Lost_within_Love_(Unsplash).jpg) |
-| `first-trip/thumb.jpeg` | Palm-fringed beach (Unsplash).jpg | Lance Asper lance_asper | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Palm-fringed_beach_(Unsplash).jpg) |
-| `first-trip/photo-1.jpeg` | Love Maldives 2016-01-14 (Unsplash).jpg | Love Maldives lovemaldives | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_Maldives_2016-01-14_(Unsplash).jpg) |
-| `first-trip/photo-2.jpeg` | Vacation at Olsztyn beach (Unsplash).jpg | freestocks.org freestocks | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Vacation_at_Olsztyn_beach_(Unsplash).jpg) |
-| `first-trip/photo-3.jpeg` | Palm trees at noon (Unsplash).jpg | Clem Onojeghuo clemono2 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Palm_trees_at_noon_(Unsplash).jpg) |
-| `first-trip/photo-4.jpeg` | La Jolla beach fun (Unsplash).jpg | frank mckenna frankiefoto | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:La_Jolla_beach_fun_(Unsplash).jpg) |
-| `first-trip/photo-5.jpeg` | Sunset beach 1 (Unsplash).jpg | Andrew Coelho andrewcoelho | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunset_beach_1_(Unsplash).jpg) |
-| `first-trip/photo-6.jpeg` | Ocean waves drone view of Palm Coast beach.jpg | Lance Asper lance_asper | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Ocean_waves_drone_view_of_Palm_Coast_beach.jpg) |
-| `player-covers/capa-1.jpeg` | Sunset Lovers (Unsplash).jpg | Christiana Rivers christiana | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunset_Lovers_(Unsplash).jpg) |
-| `player-covers/capa-2.jpeg` | Two people at sunset (Unsplash).jpg | Sebastien Gabriel sgabriel | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Two_people_at_sunset_(Unsplash).jpg) |
-| `player-covers/capa-3.jpeg` | Book couple on ottoman (Unsplash).jpg | Ben White benwhitephotography | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Book_couple_on_ottoman_(Unsplash).jpg) |
-| `player-covers/capa-4.jpeg` | Silhouettes of people during sunrise.jpg | Asad Photo Maldives | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Silhouettes_of_people_during_sunrise.jpg) |
-| `player-covers/capa-5.jpeg` | Couple on bridge overlook (Unsplash).jpg | Tord Sollie tordsollie | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couple_on_bridge_overlook_(Unsplash).jpg) |
-| `player-covers/capa-6.jpeg` | The Kiss (Unsplash).jpg | frank mckenna frankiefoto | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Kiss_(Unsplash).jpg) |
-| `player-covers/capa-7.jpeg` | Negombo Beach resort pool (Unsplash).jpg | Recal Media recalmedia | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Negombo_Beach_resort_pool_(Unsplash).jpg) |
-| `player-covers/capa-8.jpeg` | Huntington Beach, United States (Unsplash).jpg | Jeremy Bishop tidesinourveins | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Huntington_Beach,_United_States_(Unsplash).jpg) |
-| `player-covers/capa-9.jpeg` | Pink sunset couple (Unsplash).jpg | Harli Marten harlimarten | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Pink_sunset_couple_(Unsplash).jpg) |
+| `about-us.jpeg` | wild. Original public domain image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/3336779/free-photo-image-couple-travel-people-together) |
+| `fav-photo.jpeg` | Still in your arms (Unsplash).jpg | Toa Heftiba heftiba | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Still_in_your_arms_(Unsplash).jpg) |
+| `player-covers/capa-1.jpeg` | It's cold out here (Unsplash).jpg | Brooke Cagle brookecagle | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:It%27s_cold_out_here_(Unsplash).jpg) |
+| `player-covers/capa-2.jpeg` | Sunset silhouette kiss (Unsplash).jpg | Alejandra Quiroz alejandraquiroz | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunset_silhouette_kiss_(Unsplash).jpg) |
+| `player-covers/capa-3.jpeg` | Couch Serenade (Unsplash).jpg | angga aditya anggaditya27 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couch_Serenade_(Unsplash).jpg) |
+| `player-covers/capa-4.jpeg` | Winter is here 1 (Unsplash).jpg | Yana Lizunkova yanalizunkova | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Winter_is_here_1_(Unsplash).jpg) |
+| `player-covers/capa-5.jpeg` | Couple embracing in cornfield (Unsplash).jpg | Allef Vinicius seteales | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couple_embracing_in_cornfield_(Unsplash).jpg) |
+| `player-covers/capa-6.jpeg` | Should we call for help (Unsplash).jpg | Clem Onojeghuo clemono2 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Should_we_call_for_help_(Unsplash).jpg) |
+| `player-covers/capa-7.jpeg` | Photo-nic.co.uk nic 2017 (Unsplash).jpg | photo-nic.co.uk nic chiro | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Photo-nic.co.uk_nic_2017_(Unsplash).jpg) |
+| `player-covers/capa-8.jpeg` | Free couple holding hand image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5908075/image-public-domain-hands-women) |
+| `player-covers/capa-9.jpeg` | Close hands | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/3283441/free-photo-image-hand-lovely-couple-hands-hug) |
+| `dates/thumb.jpeg` | Pexels-trinity-kubassek-246367.jpg | Trinity Kubassek | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Pexels-trinity-kubassek-246367.jpg) |
+| `dates/photo-1.jpeg` | Allef Vinicius 2017-05-14 (Unsplash).jpg | Allef Vinicius seteales | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2017-05-14_(Unsplash).jpg) |
+| `dates/photo-2.jpeg` | sem título | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5947741/free-public-domain-cc0-photo) |
+| `dates/photo-3.jpeg` | Couple with sparklers (Unsplash).jpg | Priscilla Du Preez artographybyp | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Couple_with_sparklers_(Unsplash).jpg) |
+| `dates/photo-4.jpeg` | Olsztyn, Poland (Unsplash Qx5QNarbrUM).jpg | freestocks.org freestocks | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Olsztyn,_Poland_(Unsplash_Qx5QNarbrUM).jpg) |
+| `dates/photo-5.jpeg` | Teenage Couple Embrace Bank Frio | U.S. National Archives | CC0 | [rawpixel](https://www.rawpixel.com/image/8765688/photo-image-vintage-public-domain-woman) |
+| `dates/photo-6.jpeg` | sem título | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5957702/free-public-domain-cc0-photo) |
+| `dates/photo-7.jpeg` | Free young couple walking away | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5928106/photo-image-public-domain-person-free) |
+| `dates/photo-8.jpeg` | Coney Island couple (Unsplash).jpg | Tim Gouw punttim | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Coney_Island_couple_(Unsplash).jpg) |
+| `dates/photo-9.jpeg` | Newlywed couple kissing | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/11515785/newlywed-couple-kissing) |
+| `dates/photo-10.jpeg` | Newlyweds with bike and plants (Unsplash).jpg | Scott Webb scottwebb | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Newlyweds_with_bike_and_plants_(Unsplash).jpg) |
+| `random/thumb.jpeg` | Free couple holding hand image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5919282/image-public-domain-hands-women) |
+| `random/photo-1.jpeg` | Young Couple in Love.jpg | FineCorey17 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Young_Couple_in_Love.jpg) |
+| `random/photo-2.jpeg` | Drumheller, Canada (Unsplash).jpg | Genessa Panainte genessapana | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Drumheller,_Canada_(Unsplash).jpg) |
+| `random/photo-3.jpeg` | Free couple holding hand image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5924553/photo-image-public-domain-hands-women) |
+| `random/photo-4.jpeg` | Matheus Ferrero 2016-12-09 (Unsplash).jpg | Matheus Ferrero matheusferrero | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Matheus_Ferrero_2016-12-09_(Unsplash).jpg) |
+| `random/photo-5.jpeg` | The way you hold me (Unsplash).jpg | William Stitt willpower | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:The_way_you_hold_me_(Unsplash).jpg) |
+| `random/photo-6.jpeg` | Love 1 (Unsplash).jpg | Jairo Cajilima david27j | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Love_1_(Unsplash).jpg) |
+| `random/photo-7.jpeg` | Close-up couple's interlaced hands trail | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/3283234/free-photo-image-wedding-background-affection) |
+| `random/photo-8.jpeg` | sem título | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5947254/free-public-domain-cc0-photo) |
+| `random/photo-9.jpeg` | Free couple holding hands image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5927104/photo-image-public-domain-hand-person) |
+| `first-trip/thumb.jpeg` | Man holding woman hands | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/3283246/free-photo-image-couple-love) |
+| `first-trip/photo-1.jpeg` | Storm 1 (Unsplash).jpg | Cristian Newman ismaelnieto | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Storm_1_(Unsplash).jpg) |
+| `first-trip/photo-2.jpeg` | Free couple kissing image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5917122/image-public-domain-wedding-person) |
+| `first-trip/photo-3.jpeg` | Esplanada do Teleférico, Vila Nova de Gaia, Portugal (Unsplash).jpg | Mahkeo mahkeo | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Esplanada_do_Telef%C3%A9rico,_Vila_Nova_de_Gaia,_Portugal_(Unsplash).jpg) |
+| `first-trip/photo-4.jpeg` | Happily ever after (Unsplash).jpg | Jeremy Bishop tidesinourveins | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Happily_ever_after_(Unsplash).jpg) |
+| `first-trip/photo-5.jpeg` | Selfie in Sea | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5970003/selfie-sea) |
+| `first-trip/photo-6.jpeg` | Free couple holding hand image | rawpixel | CC0 | [rawpixel](https://www.rawpixel.com/image/5928114/photo-image-public-domain-hands-women) |
